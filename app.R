@@ -33,7 +33,7 @@ ui <- fluidPage(
           
           hr(), # Una línea divisoria visual
           
-          # Cambia el nombre del plotOutput
+          # Plotea
           plotOutput("automataPlot")
         )
     )   
